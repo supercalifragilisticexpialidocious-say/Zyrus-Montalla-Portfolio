@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess Engine</title>
+  <link rel="stylesheet" href="chess.css">
+</head>
+<body>
+  <h1>hkjg<span>ihdh</span> 2.0</h1>
+  <div class="subtitle">~2200 elo</div>
+
+  <div class="layout">
+    <div class="board-wrap">
+      <div id="board"></div>
+    </div>
+
+    <div class="panel">
+      <h3>Match Setup</h3>
+      <div class="row">
+        <span>You play</span>
+        <select id="sideSelect">
+          <option value="w">White</option>
+          <option value="b">Black</option>
+        </select>
+      </div>
+      <div class="row">
+        <span>Engine strength</span>
+        <select id="depthSelect">
+          <option value="4">Intermediate (d4)</option>
+          <option value="5">Expert (d5)</option>
+          <option value="6" selected>Master (d6)</option>
+          <option value="7">Grandmaster (d7, slow)</option>
+        </select>
+      </div>
+      <button class="primary" id="newGameBtn">New Game</button>
+      <div class="btnrow">
+        <button id="undoBtn">↩ Undo</button>
+        <button id="flipBtn">⟲ Flip</button>
+      </div>
+
+      <h3 style="margin-top:16px;">Status</h3>
+      <div class="status" id="statusBox">White to move.</div>
+      <div class="stat-line" id="statLine"></div>
+
+      <h3 style="margin-top:16px;">Captured</h3>
+      <div class="capt" id="captWhite"></div>
+      <div class="capt" id="captBlack"></div>
+
+      <h3 style="margin-top:16px;">Moves</h3>
+      <div class="movelist" id="moveList"></div>
+    </div>
+  </div>
+
+
+
+  <script src="chess.js"></script>
+</body>
+</html>

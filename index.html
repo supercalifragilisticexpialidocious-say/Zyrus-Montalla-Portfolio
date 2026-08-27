@@ -1,0 +1,396 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zyrus Montalla — Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Nav -->
+<nav>
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">ZM<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <div class="hero-console">
+      <div class="console-bar">
+        <span class="console-dot red"></span>
+        <span class="console-dot yellow"></span>
+        <span class="console-dot green"></span>
+        <span class="console-path">~/zyrus-montalla</span>
+      </div>
+      <div class="console-body">
+        <p class="console-line"><span class="prompt">$</span> whoami</p>
+        <h1 class="hero-name">Zyrus Montalla <img class="hero-photo" src="https://scontent.fmnl4-1.fna.fbcdn.net/v/t1.15752-9/785279912_3232626410459136_6105977662316010223_n.jpg?stp=dst-jpg_s480x480_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=0024fc&_nc_eui2=AeHxXcO-fsHemiM64uZg_-QzdDg4HrYgYqt0ODgetiBiq_umBkla3TQLKRGikpKwn0bM2VbnOBqxcUaguDnDFEbe&_nc_ohc=TiLpnTg8-HUQ7kNvwFXX_Zi&_nc_oc=Ado1hvlKadskrM5AeynXs-vKRahVb-4CejG0DdQUl2I_TJX6PGCntpjvvXLQVRo5fxVbzUQfa1r1nL3M3IWrziqN&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent.fmnl4-1.fna&_nc_ss=7a22e&oh=03_Q7cD6AFTtfesrOo6JPu7-j0nRmm3nlRLVu8aSRZ8bM1eQCs7Mg&oe=6AB62D8E" alt="Zyrus Montalla"></h1>
+        <p class="console-line"><span class="prompt">$</span> role --current</p>
+        <p class="hero-role">Web Developer</p>
+        <p class="hero-desc">I design and build systems people actually use. I work end to end, from research and interface design to databases and deployment, turning ideas into simple, practical products that work in the real world.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects <span class="arrow">→</span></a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num" data-count="6">0</div>
+        <div class="stat-label">Projects Shipped</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="1">0</div>
+        <div class="stat-label">Team Size</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="4">0</div>
+        <div class="stat-label">Languages Used</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num" data-count="3">0</div>
+        <div class="stat-label">Years Active</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ticker -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="dot"></span>JAVA</span>
+    <span class="ticker-item"><span class="dot"></span>PYTHON</span>
+    <span class="ticker-item"><span class="dot"></span>JAVASCRIPT</span>
+    <span class="ticker-item"><span class="dot"></span>UI/UX DESIGN</span>
+    <span class="ticker-item"><span class="dot"></span>SYSTEM DESIGN</span>
+    <span class="ticker-item"><span class="dot"></span>JAVA</span>
+    <span class="ticker-item"><span class="dot"></span>PYTHON</span>
+    <span class="ticker-item"><span class="dot"></span>JAVASCRIPT</span>
+    <span class="ticker-item"><span class="dot"></span>UI/UX DESIGN</span>
+    <span class="ticker-item"><span class="dot"></span>SYSTEM DESIGN</span>
+    <span class="ticker-item"><span class="dot"></span>JAVA</span>
+    <span class="ticker-item"><span class="dot"></span>PYTHON</span>
+    <span class="ticker-item"><span class="dot"></span>JAVASCRIPT</span>
+    <span class="ticker-item"><span class="dot"></span>UI/UX DESIGN</span>
+    <span class="ticker-item"><span class="dot"></span>SYSTEM DESIGN</span>
+  </div>
+</div>
+
+<!-- About -->
+<section id="about" class="section">
+  <div class="section-head reveal">
+    <p class="section-label">01 · About</p>
+    <h2 class="section-title">Who I am</h2>
+    <p class="section-subtitle">Designing and building websites from the first idea to the final product. I focus on creating clean designs, writing functional code, and connecting everything to a working database. I like turning simple ideas into useful, responsive, and user-friendly web experiences.</p>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm a Web Developer who enjoys building clean, functional, and user-friendly websites. I work on both the design and development side, creating responsive interfaces and reliable systems that connect smoothly with databases and other features.</p>
+      <p>I work on web development projects from start to finish, including design, coding, and testing. I like making sure every part of the website works well together.</p>
+
+      <div class="about-details">
+        <div class="detail-item">
+          <span class="detail-label">Focus</span>
+          <span class="detail-value">Interface design + application logic</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Approach</span>
+          <span class="detail-value">Solo end-to-end builds, research to deploy</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">Currently</span>
+          <span class="detail-value">Building dashboards and interactive tools</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-panel reveal">
+      <p class="panel-label">Skill levels</p>
+      <div class="skills-grid">
+        <div class="skill-item">
+
+          <div class="skill-name"><span>Frontend Development</span><span class="skill-pct">90%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="--pct:90%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>Backend Development</span><span class="skill-pct">90%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="--pct:90%"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-name"><span>UI/UX Design</span><span class="skill-pct">90%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="--pct:90%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <p class="section-label">02 · Projects</p>
+    <h2 class="section-title">Recent work</h2>
+    <p class="section-subtitle">Six builds, six different problems. solutions solve </p>
+  </div>
+
+  <div class="projects-grid">
+
+    <article class="project-card reveal">
+      <div class="card-bar">
+        <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+        <span class="card-status">completed</span>
+      </div>
+      <div class="project-body">
+        <span class="project-icon">🏥</span>
+        <h3 class="project-title">Medical Management System</h3>
+        <p class="project-desc">A healthcare platform for managing patient records, appointments, and prescriptions with secure, structured data handling.</p>
+        <div class="project-stack"><span>Java</span><span>Database</span><span>Healthcare IT</span></div>
+        <div class="project-footer">
+          <button class="project-link" onclick="openProjectModal('medical')">View details <span class="arrow">→</span></button>
+          <button class="project-link ghost" onclick="openProjectDemo('medical')">Live demo</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="card-bar">
+        <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+        <span class="card-status">completed</span>
+      </div>
+      <div class="project-body">
+        <span class="project-icon">👤</span>
+        <h3 class="project-title">Profile Management System</h3>
+        <p class="project-desc">Secure authentication and profile customization with role-based access control for a smooth account experience.</p>
+        <div class="project-stack"><span>Java</span><span>Authentication</span><span>Database</span></div>
+        <div class="project-footer">
+          <button class="project-link" onclick="openProjectModal('profile')">View details <span class="arrow">→</span></button>
+          <button class="project-link ghost" onclick="openProjectDemo('profile')">Live demo</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="card-bar">
+        <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+        <span class="card-status">completed</span>
+      </div>
+      <div class="project-body">
+        <span class="project-icon">🌤️</span>
+        <h3 class="project-title">Weather Application</h3>
+        <p class="project-desc">Real-time weather tracking with location-based forecasts, interactive maps, and multi-day forecasting.</p>
+        <div class="project-stack"><span>Python</span><span>Weather API</span><span>Data Analysis</span></div>
+        <div class="project-footer">
+          <button class="project-link" onclick="openProjectModal('weather')">View details <span class="arrow">→</span></button>
+          <button class="project-link ghost" onclick="openProjectDemo('weather')">Live demo</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="card-bar">
+        <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+        <span class="card-status">completed</span>
+      </div>
+      <div class="project-body">
+        <span class="project-icon">💣</span>
+        <h3 class="project-title">Minesweeper Game</h3>
+        <p class="project-desc">The classic game with a modern UI, multiple difficulty levels, and a full scoring and statistics system.</p>
+        <div class="project-stack"><span>Python</span><span>Game Dev</span><span>UI/UX</span></div>
+        <div class="project-footer">
+          <button class="project-link" onclick="openProjectModal('minesweeper')">View details <span class="arrow">→</span></button>
+          <button class="project-link ghost" onclick="openProjectDemo('minesweeper')">Play game</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="card-bar">
+        <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+        <span class="card-status">completed</span>
+      </div>
+      <div class="project-body">
+        <span class="project-icon">♟️</span>
+        <h3 class="project-title">Chess</h3>
+        <p class="project-desc">An interactive tool that visualizes chess moves and strategies, with live performance metrics.</p>
+        <div class="project-stack"><span>JavaScript</span><span>C++</span><span>Automation</span></div>
+        <div class="project-footer">
+          <button class="project-link" onclick="openProjectModal('vchess')">View details <span class="arrow">→</span></button>
+          <button class="project-link ghost" onclick="openProjectDemo('vchess')">Live demo</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card reveal">
+      <div class="card-bar">
+        <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+        <span class="card-status">2026</span>
+      </div>
+      <div class="project-body">
+        <span class="project-icon">🏙️</span>
+        <h3 class="project-title">Smart City Dashboard</h3>
+        <p class="project-desc">A dashboard for monitoring smart city systems. traffic, energy, and public services, with real-time visualization.</p>
+        <div class="project-stack"><span>REST API</span><span>JavaScript</span><span>Node.js</span></div>
+        <div class="project-footer">
+          <button class="project-link" onclick="openProjectModal('smartcity')">View details <span class="arrow">→</span></button>
+          <button class="project-link ghost" onclick="openProjectDemo('smartcity')">Live demo</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Process -->
+<section id="process" class="section process-section">
+  <div class="section-head reveal">
+    <p class="section-label">03 · Process</p>
+    <h2 class="section-title">How a build happens</h2>
+    <p class="section-subtitle">Four stages, run in order, every time.</p>
+  </div>
+
+  <div class="process-steps">
+    <div class="process-step reveal">
+      <div class="step-number">01</div>
+      <h3 class="step-title">Research</h3>
+      <p class="step-description">Understanding user needs, market trends, and project requirements through deep analysis.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-number">02</div>
+      <h3 class="step-title">Wireframe</h3>
+      <p class="step-description">Creating low-fidelity layouts to establish information architecture and user flow.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-number">03</div>
+      <h3 class="step-title">Prototype</h3>
+      <p class="step-description">Building interactive prototypes to test concepts and validate design decisions.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-number">04</div>
+      <h3 class="step-title">Ship</h3>
+      <p class="step-description">Polishing every detail and preparing assets for development handoff.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact-section">
+  <div class="contact-inner">
+    <div class="section-head reveal">
+      <p class="section-label contact-label">04 · Contact</p>
+      <h2 class="section-title contact-title">Let's build something</h2>
+      <p class="contact-sub">Have a project in mind? I'm one message away.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=zyrustugaymontalla12@gmail.com&su=" class="contact-link-item">
+          <span class="contact-link-icon">📧</span>
+          <span class="contact-link-text">
+            <span class="contact-link-type">Email</span>
+            <span class="contact-link-val">zyrustugaymontalla12@gmail.com</span>
+          </span>
+        </a>
+        <a href="tel:+639260796056" class="contact-link-item">
+          <span class="contact-link-icon">📱</span>
+          <span class="contact-link-text">
+            <span class="contact-link-type">Phone</span>
+            <span class="contact-link-val">+63 926 079 6056</span>
+          </span>
+        </a>
+
+        <div class="social-block">
+          <p class="social-label">Find me elsewhere</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/pneumonoultramicroscopicsiilicovolcanoconiosis" class="social-link" title="Facebook">📘</a>
+            <a href="https://www.instagram.com/kuya_zyzu/" class="social-link" title="Instagram">📷</a>
+            <a href="https://github.com/Supercalifragilisticexpialidocious-say" class="social-link" title="GitHub">⚙️</a>
+            <a href="https://mail.google.com/mail/u/0/?view=cm&fs=1&to=zyrustugaymontalla12@gmail.com&su=" class="social-link" title="Gmail">✉️</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label class="form-label" for="name">Your name</label>
+          <input class="form-input" type="text" id="name" name="name" placeholder="Juan Dela Cruz" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="email">Your email</label>
+          <input class="form-input" type="email" id="email" name="email" placeholder="juan@example.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="subject">Subject</label>
+          <input class="form-input" type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="message">Message</label>
+          <textarea class="form-textarea" id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn-send">Send message <span class="arrow">→</span></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Zyrus Montalla. All rights reserved. <span>Designed &amp; built solo.</span></p>
+</footer>
+
+<!-- Project Modal -->
+<div id="projectModal" class="modal">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeProjectModal()" aria-label="Close">&times;</button>
+    <div class="modal-bar">
+      <span class="console-dot red"></span><span class="console-dot yellow"></span><span class="console-dot green"></span>
+    </div>
+    <h2 class="modal-title" id="modalTitle">Project Title</h2>
+    <p class="modal-description" id="modalDescription">Project description goes here.</p>
+
+    <div class="modal-details">
+      <div class="modal-detail-item">
+        <span class="detail-label">Status</span>
+        <span class="detail-value" id="modalStatus">Completed</span>
+      </div>
+      <div class="modal-detail-item">
+        <span class="detail-label">Year</span>
+        <span class="detail-value" id="modalYear">2026</span>
+      </div>
+      <div class="modal-detail-item">
+        <span class="detail-label">Team</span>
+        <span class="detail-value" id="modalTeam">Solo</span>
+      </div>
+      <div class="modal-detail-item">
+        <span class="detail-label">Category</span>
+        <span class="detail-value" id="modalCategory">Web</span>
+      </div>
+    </div>
+
+    <div class="modal-tags" id="modalTags"></div>
+
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalDemoBtn" onclick="openProjectDemo(currentProject)">View Demo</button>
+      <button class="btn btn-ghost" onclick="closeProjectModal()">Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
