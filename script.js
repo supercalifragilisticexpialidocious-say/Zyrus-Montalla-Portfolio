@@ -211,7 +211,7 @@ function initCounterAnimation() {
 function openProjectDemo(projectKey) {
     const projectUrls = {
         // Add real project URLs here as they go live
-        medical: 'med/med.html',
+        medical: 'med/index.html',
         profile: 'profile/profile.html',
         weather: 'weather/index.html',
         minesweeper: 'mine/index.html',
